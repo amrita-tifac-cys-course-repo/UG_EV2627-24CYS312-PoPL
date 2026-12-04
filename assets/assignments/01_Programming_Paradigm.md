@@ -34,7 +34,7 @@ The objective of this assignment is to deepen your understanding of programming 
 
 #### Submission:
 
-- **Presentations and Report (in Latex Format)** should be submitted electronically via [AUMS](). [Latex Templates](../templates/) available here.
+- **Presentations and Report (in Latex Format)** should be submitted electronically via [AUMS](https://aumscb.amrita.edu/portal/directtool/fd818dc8-9dd2-4a80-a54a-91c2de4c95a4/). [Latex Templates](../templates/) available here.
 - **File Naming Convention:**
   - Assignment01-CYS210XX_Report.pdf
   - Assignment01-CYS210XX_Presentation.pdf
