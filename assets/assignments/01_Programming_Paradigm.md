@@ -1,6 +1,6 @@
 # 20CYS312 - Principles of Programming Languages
 
-## Assignment - 01: Exploring Programming Paradigms   ![](https://img.shields.io/badge/-Planned-darkgreen) 
+## Assignment - 01: Exploring Programming Paradigms   ![](https://img.shields.io/badge/-Completed-darkgreen) 
 
 - **Date of Start:** ![](https://img.shields.io/badge/-16_Nov_2026_4:00_PM-green)
 - **Date of Submission:** ![](https://img.shields.io/badge/-05_Dec_2026_11:00_PM-darkred) 
@@ -71,7 +71,6 @@ The objective of this assignment is to deepen your understanding of programming 
 | 18 | Imperative - **Rust** | Functional - **Scala** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24018/Assignment01-CYS24018_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24018/Assignment01-CYS24018_Presentation.pdf) |
 | 19 | Declarative - **HiveQL** | Scripting - **Lua** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24019/Assignment01-CYS24019_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24019/Assignment01-CYS24019_Presentation.pdf) |
 | 20 | Object-Oriented - **Kotlin** | Logic - **MiniZinc** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24020/Assignment01-CYS24020_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24020/Assignment01-CYS24020_Presentation.pdf) |
-| 21 | Functional - **Racket** | Concurrent - **Akka** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24021/Assignment01-CYS24021_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24021/Assignment01-CYS24021_Presentation.pdf) |
 | 22 | Imperative - **Objective-C** | Event-Driven - **Node.js** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24022/Assignment01-CYS24022_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24022/Assignment01-CYS24022_Presentation.pdf) |
 | 23 | Reactive - **Angular** | Aspect-Oriented - **Spring AOP** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24023/Assignment01-CYS24023_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24023/Assignment01-CYS24023_Presentation.pdf) |
 | 24 | Scripting - **Bash** | Meta-Programming - **Groovy** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24024/Assignment01-CYS24024_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24024/Assignment01-CYS24024_Presentation.pdf) |
@@ -110,7 +109,6 @@ The objective of this assignment is to deepen your understanding of programming 
 | 57 | Imperative - **Objective-C** | Event-Driven - **Node.js** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24057/Assignment01-CYS24057_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24057/Assignment01-CYS24057_Presentation.pdf) |
 | 58 | Scripting - **Bash** | Imperative - **Rust** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24058/Assignment01-CYS24058_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24058/Assignment01-CYS24058_Presentation.pdf) |
 | 59 | Reactive - **Dart** | Aspect-Oriented - **Django** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24059/Assignment01-CYS24059_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24059/Assignment01-CYS24059_Presentation.pdf) |
-| 60 | Meta-Programming - **Groovy** | Scripting - **Shell** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24060/Assignment01-CYS24060_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24060/Assignment01-CYS24060_Presentation.pdf) |
 | 61 | Logic - **Datalog** | Scripting - **PowerShell** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24061/Assignment01-CYS24061_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24061/Assignment01-CYS24061_Presentation.pdf) |
 | 62 | Concurrent - **Clojure** | Procedural - **Ada** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24062/Assignment01-CYS24062_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24062/Assignment01-CYS24062_Presentation.pdf) |
 | 63 | Event-Driven - **Vue.js** | Imperative - **MATLAB** |  [![](https://img.shields.io/badge/-Report-blue)](submissions/24063/Assignment01-CYS24063_Report.pdf) <br/> [![](https://img.shields.io/badge/-Presentation-brown)](submissions/24063/Assignment01-CYS24063_Presentation.pdf) |
