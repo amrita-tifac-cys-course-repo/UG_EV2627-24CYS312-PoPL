@@ -4,13 +4,12 @@
 
 # 24CYS312 - Principles of Programming Languages ![](https://img.shields.io/badge/-Started-darkgreen)
 ![](https://img.shields.io/badge/Batch-24CYS-gold) ![](https://img.shields.io/badge/UG-blue) ![](https://img.shields.io/badge/Subject-PoPL-blue) <br/>
-![](https://img.shields.io/badge/Lecture-2-orange) ![](https://img.shields.io/badge/Practical-3-orange) ![](https://img.shields.io/badge/Credits-3-orange) <br/> ![](https://img.shields.io/badge/Students-136-gold) <br/> 
+![](https://img.shields.io/badge/Lecture-2-orange) ![](https://img.shields.io/badge/Practical-3-orange) ![](https://img.shields.io/badge/Credits-3-orange) <br/> ![](https://img.shields.io/badge/Students-67-gold) <br/> 
 
 #### Pre-requisite: 24CYS113 - Computer Programming, and 24CYS204 - Advanced Programming
 
 #### Course Instructor:  
 ##### Section - A: Mr. Ramaguru Radhakrishnan, Assistant Professor (Senior Grade), TIFAC-CORE in Cyber Security.
-##### Section - B: Dr. Rohini M, Assistant Professor (Senior Grade), TIFAC-CORE in Cyber Security.
 
 ### :books: Course Outcome
 
@@ -29,6 +28,10 @@
 
 | Course Start | 16 - Nov - 2026 |
 |--------------|-----------------|
+| Assignment #01 | 16 - Nov - 2026 |
+| Assignment #01 - Closes | 04 - Dec - 2026 | 
+| Lab Evaluation #1 |  |
+| Mid Term Examination | | 
 
 ## Haskell
 - [Installation](https://www.haskell.org/ghcup/)
