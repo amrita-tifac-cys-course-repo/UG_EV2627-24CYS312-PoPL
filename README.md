@@ -3,7 +3,7 @@
 </p>
 
 # 24CYS312 - Principles of Programming Languages ![](https://img.shields.io/badge/-Started-darkgreen)
-![](https://img.shields.io/badge/Batch-24CYS-gold) ![](https://img.shields.io/badge/UG-blue) ![](https://img.shields.io/badge/Subject-PoPL-blue) <br/>
+![](https://img.shields.io/badge/Batch-24CYS--A-gold) ![](https://img.shields.io/badge/UG-blue) ![](https://img.shields.io/badge/Subject-PoPL-blue) <br/>
 ![](https://img.shields.io/badge/Lecture-2-orange) ![](https://img.shields.io/badge/Practical-3-orange) ![](https://img.shields.io/badge/Credits-3-orange) <br/> ![](https://img.shields.io/badge/Students-67-gold) <br/> 
 
 #### Pre-requisite: 24CYS113 - Computer Programming, and 24CYS204 - Advanced Programming
@@ -28,10 +28,16 @@
 
 | Course Start | 16 - Nov - 2026 |
 |--------------|-----------------|
-| Assignment #01 | 16 - Nov - 2026 |
-| Assignment #01 - Closes | 04 - Dec - 2026 | 
-| Lab Evaluation #1 |  |
-| Mid Term Examination | | 
+| Assignment #01: Opens| 16 - Nov - 2026 |
+| Assignment #01: Closes | 04 - Dec - 2026 | 
+| Lab Evaluation #1 | 28 - Dec - 2026 |
+| Practice Assignment: Opens | 10 - Jan - 2027 | 
+| Practice Assignment: Closes | 25 - Jan - 2027 | 
+| Mid Term Examination | Feb - 2027 | 
+| Assignment #02: Opens | 15 - Feb - 2027 |
+| Assignment #02: Closes | 28 - Feb - 2027 |
+| Lab Evaluation #2 | Mar - 2027 | 
+| End Semester Examination | Mar - 2027 | 
 
 ## Haskell
 - [Installation](https://www.haskell.org/ghcup/)
@@ -52,4 +58,3 @@
 ### Resources
 - [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2021)
 - [Book](https://doc.rust-lang.org/book/)
-
