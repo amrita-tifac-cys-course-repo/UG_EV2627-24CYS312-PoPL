@@ -1,4 +1,4 @@
-# 20CYS312 - Principles of Programming Languages
+# 24CYS312 - Principles of Programming Languages
 
 ## Assignment - 01: Exploring Programming Paradigms   ![](https://img.shields.io/badge/-Completed-darkgreen) 
 
@@ -38,7 +38,10 @@ The objective of this assignment is to deepen your understanding of programming 
 - **File Naming Convention:**
   - Assignment01-CYS210XX_Report.pdf
   - Assignment01-CYS210XX_Presentation.pdf
-- Presentations can be conducted in-person 
+- Presentations can be conducted in-person
+
+#### Presentation Schedule:
+[Click Here](submissions/presentation_schedule.md) to view the schedule.
 
 #### Grading Criteria:
 
